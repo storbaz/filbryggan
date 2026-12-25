@@ -35,6 +35,7 @@ input:not([type=file]), select, textarea { font: inherit; font-weight: 400; colo
 pre { margin: 0; font: .9rem/1.75 var(--mono); padding: 1.1rem 1.2rem; border-radius: .5rem; overflow-x: auto; }
 .new { background: var(--soft); } .old { background: var(--ink); color: #dfe9e4; }
 mark { color: #14201b; border-radius: .15rem; padding: .1rem .12rem; margin-inline: -.12rem; } .old mark { padding-inline: 0; margin-inline: 0; } .giro { background: #ffc7b0; } .ref { background: #a9d8ff; } .amount { background: #ffdf70; } .name { background: #c9e8a9; }
+.safe { margin: .9rem 0 0; font-weight: 600; } .data { background: var(--soft); } .data .intro { font-size: 1.18rem; margin-bottom: 1.8rem; } .facts { display: grid; gap: 1.6rem 3.5rem; } .facts h3 { font-size: 1.1rem; margin: 0 0 .3rem; } .facts p { margin: 0; } .data .note { margin-top: 1.8rem; }
 .price { background: var(--green); color: #fff; } .price .button { background: #fff; color: var(--green); } .price .button:hover { background: var(--soft); } .deal { margin-top: 2.2rem; border-top: 1px solid #ffffff66; padding-top: 1.6rem; max-width: 46rem; } .deal h3 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 .6rem; } .deal p { margin: 0; } .deal .act + p { margin-top: 1rem; font-size: .95rem; } .offers { display: grid; gap: 2rem 3.5rem; } .offers > div { border-top: 3px solid #fff; padding-top: 1rem; } .offers strong { display: block; font-size: 1.9rem; line-height: 1.2; margin-bottom: .7rem; }
 ul { padding-left: 1.2rem; margin: 0; } li + li { margin-top: .4rem; }
 .split { display: grid; gap: 2.6rem 3.5rem; } .split > * { min-width: 0; } .split h2:not(:first-child) { margin-top: 2.2rem; }
@@ -47,4 +48,4 @@ td small { display: block; }
 .note { color: var(--muted); font-size: .96rem; max-width: 44rem; margin: 1rem 0 0; } .note:empty { display: none; }
 details { border-top: 1px solid var(--line); padding: .9rem 0; } summary { font-weight: 700; cursor: pointer; } .faq p { margin: .5rem 0 0; color: var(--muted); } #lines { margin-top: 1.4rem; } #lines pre { margin-top: .8rem; max-height: 26rem; overflow: auto; }
 footer { border-top: 1px solid var(--line); padding-block: 1.5rem; color: var(--muted); font-size: .92rem; }
-@media (min-width: 62rem) { .hero { grid-template-columns: 1fr 1.05fr; } .split, .offers, #company { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 62rem) { .hero { grid-template-columns: 1fr 1.05fr; } .split, .offers, .facts, #company { grid-template-columns: 1fr 1fr; } }

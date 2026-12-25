@@ -67,7 +67,7 @@ async function open(file) {
 
 onFile(form, open, () => { result = null; say(errors.xml, true); show(); });
 form.elements.giro.addEventListener("input", run);
-$("demo").addEventListener("click", async () => { form.elements.giro.value = ""; source = await (await fetch("assets/exempel-camt054.xml")).text(); demo = true; run(); });
+$("demo").addEventListener("click", () => { form.elements.giro.value = ""; source = $("example").textContent; demo = true; run(); });
 $("download").addEventListener("click", () => download(result.file.bytes, `BGMAX_${result.created.slice(0, 19).replace(/\D/g, "")}.txt`, "text/plain", !demo));
 
 form.hidden = false;
